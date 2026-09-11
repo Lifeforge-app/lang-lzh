@@ -53,6 +53,11 @@
       "error": "刪除項時有誤。請復試。"
     },
     "searchFilters": "尋篩",
+    "datePicker": {
+      "title": "選日",
+      "titleWithTime": "選日時",
+      "yearMonth": "選年月"
+    },
     "iconPicker": {
       "title": "擇圖示",
       "items": {
