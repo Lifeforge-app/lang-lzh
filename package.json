@@ -7,5 +7,9 @@
     "code": "lzh",
     "displayName": "文言文",
     "icon": "circle-flags:cn"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lifeforge-app/lang-lzh.git"
   }
 }
