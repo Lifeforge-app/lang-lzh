@@ -10,7 +10,8 @@
       "password": "密碼",
       "dateOfBirth": "生辰",
       "twoFA": "雙重驗證",
-      "oauth": "OAuth供應商"
+      "oauth": "OAuth供應商",
+      "scanToLogin": "掃碼登入"
     },
     "desc": {
       "profilePicture": "上傳頭像以飾汝帳。",
@@ -20,7 +21,8 @@
       "password": "設強密碼以護汝帳。",
       "dateOfBirth": "錄汝生辰，或有驚喜！",
       "twoFA": "啟登入系統時之雙重驗證。",
-      "oauth": "配置OAuth提供商以啟用第三方登入。"
+      "oauth": "配置OAuth提供商以啟用第三方登入。",
+      "scanToLogin": "允許以已驗證之裝置掃碼登入。"
     },
     "empty": "未設"
   },
