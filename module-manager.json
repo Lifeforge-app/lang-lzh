@@ -3,16 +3,6 @@
   "description": "以UI為基之LifeForge模組總管",
   "category": "類別",
   "subsections": {
-    "modules": "模組",
-    "categories": "類別"
-  },
-  "buttons": {
-    "uninstall": "卸載",
-    "addTranslation": "增譯文",
-    "addCategory": "增類別",
-    "add category": "增類別"
-  },
-  "subsectionTitleAndDesc": {
     "modules": {
       "title": "模組",
       "description": "裝、更、除LifeForge實例之模組"
@@ -21,6 +11,12 @@
       "title": "類別",
       "description": "理並重排側欄類別以自訂導覽"
     }
+  },
+  "buttons": {
+    "uninstall": "卸載",
+    "addTranslation": "增譯文",
+    "addCategory": "增類別",
+    "add category": "增類別"
   },
   "items": {
     "category": "類別"

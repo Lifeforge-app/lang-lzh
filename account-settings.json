@@ -11,7 +11,15 @@
       "dateOfBirth": "生辰",
       "twoFA": "雙重驗證",
       "oauth": "OAuth供應商",
-      "scanToLogin": "掃碼登入"
+      "scanToLogin": "掃碼登入",
+      "smtpHost": "SMTP驛",
+      "smtpPort": "SMTP埠",
+      "smtpSecure": "安接",
+      "smtpUsername": "SMTP用戶名",
+      "smtpPassword": "SMTP密碼",
+      "smtpFromName": "寄者名",
+      "smtpFromEmail": "寄者郵驛",
+      "smtpActions": "存而試"
     },
     "desc": {
       "profilePicture": "上傳頭像以飾汝帳。",
@@ -22,7 +30,16 @@
       "dateOfBirth": "錄汝生辰，或有驚喜！",
       "twoFA": "啟登入系統時之雙重驗證。",
       "oauth": "配置OAuth提供商以啟用第三方登入。",
-      "scanToLogin": "允許以已驗證之裝置掃碼登入。"
+      "scanToLogin": "允許以已驗證之裝置掃碼登入。",
+      "passwordReset": "發密碼重置鏈至帳郵驛以更密碼。",
+      "smtpHost": "寄郵所用SMTP伺服器之主機名。",
+      "smtpPort": "SMTP伺服器所聽之埠，常為587或465。",
+      "smtpSecure": "啟隱式TLS，常配465埠。587埠用STARTTLS則勿啟。",
+      "smtpUsername": "用以驗SMTP伺服器之用戶名。",
+      "smtpPassword": "SMTP用戶名所配之密碼。",
+      "smtpFromName": "寄郵所顯之寄者名。",
+      "smtpFromEmail": "寄郵所用之寄者郵驛。",
+      "smtpActions": "存SMTP之設，或發試郵以驗其連。"
     },
     "empty": "未設"
   },
@@ -55,11 +72,15 @@
     "oauthProvider": {
       "create": "加OAuth提供商",
       "update": "更新OAuth提供商"
-    }
+    },
+    "testSmtp": "發試郵"
   },
   "buttons": {
     "changePassword": "改密碼",
-    "configure": "配置"
+    "configure": "配置",
+    "save": "存",
+    "sendResetEmail": "發重置郵",
+    "sendTestEmail": "發試郵"
   },
   "inputs": {
     "dateOfBirth": "生辰",
@@ -82,6 +103,39 @@
       "provider": "提供商",
       "clientId": "客戶端ID",
       "clientSecret": "客戶端密鑰"
+    },
+    "smtpHost": {
+      "label": "SMTP驛",
+      "placeholder": "smtp.example.com"
+    },
+    "smtpPort": {
+      "label": "SMTP埠",
+      "placeholder": "587"
+    },
+    "smtpSecure": {
+      "label": "用安接 (TLS/SSL)",
+      "description": "啟隱式TLS（常配465埠）。587埠用STARTTLS則勿啟。"
+    },
+    "smtpUsername": {
+      "label": "用戶名",
+      "placeholder": "輸入SMTP用戶名"
+    },
+    "smtpPassword": {
+      "label": "密碼",
+      "placeholder": "輸入SMTP密碼",
+      "placeholderConfigured": "留空以保已存之密碼"
+    },
+    "smtpFromName": {
+      "label": "寄者名",
+      "placeholder": "LifeForge"
+    },
+    "smtpFromEmail": {
+      "label": "寄者郵驛",
+      "placeholder": "noreply@example.com"
+    },
+    "testRecipient": {
+      "label": "受者郵驛",
+      "placeholder": "輸入受者郵驛"
     }
   },
   "messages": {
@@ -92,6 +146,16 @@
     "oauth": {
       "changeConfirm": "確欲更OAuth憑證乎？",
       "changeAlert": "更新客戶端ID及密鑰將取代現有者。此操作不可逆。"
+    },
+    "smtp": {
+      "saveSuccess": "SMTP之設已存。",
+      "saveError": "存SMTP之設未成。",
+      "testSuccess": "試郵已發。",
+      "testError": "試郵未發。"
+    },
+    "passwordReset": {
+      "sent": "密碼重置鏈已發至帳郵驛。",
+      "error": "密碼重置郵未發。"
     }
   },
   "misc": {
@@ -102,6 +166,15 @@
   },
   "tabs": {
     "personalInformation": "個人資料",
-    "accountAndSecurity": "帳戶與安全"
+    "accountAndSecurity": "帳戶與安全",
+    "smtpConfiguration": "SMTP之設"
+  },
+  "validation": {
+    "smtpHostRequired": "SMTP驛為必填",
+    "smtpPortInvalid": "埠須為1至65535之整數",
+    "smtpFromEmailRequired": "寄者郵驛為必填",
+    "smtpFromEmailInvalid": "無效之郵驛",
+    "smtpRecipientRequired": "受者郵驛為必填",
+    "smtpRecipientInvalid": "無效之郵驛"
   }
 }

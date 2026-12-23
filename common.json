@@ -271,7 +271,8 @@
       "caution": "慎",
       "tip": "竅",
       "important": "要"
-    }
+    },
+    "viewMode": "觀法"
   },
   "sidebar": {
     "buttons": {
@@ -295,28 +296,7 @@
     "action": {
       "create": "建",
       "update": "更",
-      "delete": "刪",
-      "rename": "更名",
-      "pin": "釘",
-      "unpin": "解釘",
-      "archive": "歸檔",
-      "unarchive": "解檔",
-      "remove": "除",
-      "add": "增",
-      "save": "存",
-      "public": "公開",
-      "private": "私藏",
-      "replace": "替",
-      "clearMedium": "清",
-      "thumbnail": "更縮圖",
-      "generate": "生",
-      "cleanedup": "理",
-      "summarized": "撮",
-      "unlock": "解鎖",
-      "download": "下載",
-      "NASFilesReady": " 檔已備妥待下載。請至NAS取之。",
-      "addedToFavourites": "加至好",
-      "removedFromFavourites": "自好移除"
+      "delete": "刪"
     },
     "redirected": "已重導",
     "redirecting": "重導中...",
@@ -336,7 +316,10 @@
     "or": "或",
     "buttons": {
       "signIn": "登入",
-      "proceed": "進"
+      "proceed": "進",
+      "forgotPassword": "忘密碼乎？",
+      "resetPassword": "重置密碼",
+      "backToSignIn": "歸登入"
     },
     "inputs": {
       "emailOrUsername": {
@@ -398,7 +381,9 @@
       "invalidFields": "無效欄位。請填入有效之郵驛及密碼。",
       "quotaExceeded": "已達試次上限。請稍後復試。",
       "unknownError": "未知之誤。請稍後復試。",
-      "invalidLoginAttempt": "無效之登入嘗試。請復試。"
+      "invalidLoginAttempt": "無效之登入嘗試。請復試。",
+      "passwordResetSent": "密碼重置鏈已發至帳郵驛。",
+      "passwordResetInvalid": "此重置鏈無效或已過期。請求新者。"
     },
     "qrLogin": {
       "title": "掃以登入",
@@ -416,7 +401,16 @@
       "scanQRCode": "掃QR碼以登入",
       "invalidQR": "無效之QR碼",
       "sessionNotFound": "會話未見或已過期",
-      "alreadyApproved": "會話已准"
+      "alreadyApproved": "會話已准",
+      "close": "閉"
+    },
+    "resetPassword": {
+      "title": "重置密碼",
+      "desc": "為汝帳擇新密碼。",
+      "invalidTitle": "無效之重置鏈",
+      "invalidDesc": "此密碼重置鏈無效或已過期。",
+      "successTitle": "密碼已重置",
+      "successDesc": "汝之密碼已更。今可用新密碼登入。"
     }
   },
   "vault": {
@@ -464,6 +458,104 @@
           "failed": "OTP驗敗"
         }
       }
+    }
+  },
+  "recurring": {
+    "freqs": {
+      "yearly": "歲",
+      "monthly": "月",
+      "weekly": "週",
+      "daily": "日",
+      "hourly": "時"
+    },
+    "onThe": {
+      "first": "首",
+      "second": "次",
+      "third": "三",
+      "fourth": "四",
+      "last": "末"
+    },
+    "onTheDay": {
+      "weekday": "平日",
+      "day": "日",
+      "weekendDay": "週末"
+    },
+    "endTypes": {
+      "never": "永不",
+      "after": "後",
+      "on": "於日"
+    },
+    "inputs": {
+      "on": "日期",
+      "after": "次數",
+      "executions": "行次",
+      "durationUnit": "期之單位",
+      "durationAmount": "期數",
+      "frequency": "頻率",
+      "yearly": {
+        "exactDate": {
+          "title": "於定日",
+          "inputs": {
+            "month": "月",
+            "date": "日"
+          }
+        },
+        "relativeDay": {
+          "title": "於相對日",
+          "inputs": {
+            "onThe": "第",
+            "onTheDay": "日",
+            "ofTheMonth": "月"
+          }
+        }
+      },
+      "monthly": {
+        "inputs": {
+          "every": "每",
+          "months": "月"
+        },
+        "exactDate": {
+          "title": "於定日",
+          "inputs": {
+            "date": "日"
+          }
+        },
+        "relativeDay": {
+          "title": "於相對日",
+          "inputs": {
+            "onThe": "第",
+            "onTheDay": "日"
+          }
+        }
+      },
+      "weekly": {
+        "inputs": {
+          "every": "每",
+          "weeks": "週",
+          "onDays": "日"
+        }
+      },
+      "daily": {
+        "inputs": {
+          "every": "每",
+          "days": "日"
+        }
+      },
+      "hourly": {
+        "inputs": {
+          "every": "每",
+          "hours": "時"
+        }
+      },
+      "endType": "終"
+    },
+    "durationUnits": {
+      "minute": "分",
+      "hour": "時",
+      "day": "日",
+      "week": "週",
+      "month": "月",
+      "year": "年"
     }
   }
 }

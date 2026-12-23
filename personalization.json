@@ -74,7 +74,8 @@
       "displayName": "顯示名",
       "fontFamily": "字體族",
       "fontWeight": "字重",
-      "fontFile": "字體檔"
+      "fontFile": "字體檔",
+      "previewText": "預覽之文"
     },
     "modals": {
       "fontFamilySelector": "字體族選擇器",
@@ -155,5 +156,9 @@
     "colorHex": "色Hex值"
   },
   "notApplicable": "不適用",
-  "unsupportedModulesWarning": "以下有司不助選言："
+  "unsupportedModulesWarning": "以下有司不助選言：",
+  "applyThemeToLoginSelector": {
+    "title": "施主題於登入頁",
+    "desc": "登入頁用汝所擇之貌與語。"
+  }
 }
