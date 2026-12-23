@@ -1,6 +1,7 @@
 {
   "buttons": {
     "create": "建",
+    "createAll": "全建",
     "update": "更",
     "edit": "修",
     "rename": "更名",
